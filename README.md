@@ -168,9 +168,11 @@ Opens at **http://localhost:8501** → click **▶ Run Full Analysis** in the si
 ---
 
 ## 👤 Author
+Taniya Sankhe
+Nayanshree Purbia
+Shivam Gupta
+Durgesh Deore  
 
-**Durgesh Badrinath Deore**  
-**Taniya Sankhe**  
 Built for ET Hackathon 2025
 
 ---
